@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js" integrity="sha256-/JqT3SQfawRcv/BIHPThkBvs0OEvtFFmqPF/lYI/Cxo=" crossorigin="anonymous"></script>
+    <script>
+        $(document).ready(()=>{
+            alert("Hi! Welcome");
+            $('#players').hide();
+            $('.one,.two,.three').hide();
+            $('.viratcarrer').hide();
+            $('.rohitcarrer').hide();
+            $('.sachincarrer').hide();
+            $('body').css({
+                
+                backgroundRepeat:"no-repeat",
+                backgroundSize:"cover",
+                backgroundImage:"url('https://www.joinpaperplanes.com/wp-content/uploads/2024/02/Chinnaswamy-Stadium-%E2%80%94-Header.png')"
+            })
+            $("#about").css({
+                color:"#ffffff",
+                color:"white",
+                padding:"20px",
+                backgroundColor:"rgba(20,20,20,0.75)"
+            });
+            $('h1').css({
+                color:"white",
+                textAlign:"center",
+            })
+            
+            $('#hide').click(()=>{
+                $('#players').hide();
+            })
+        $("#toggle").click(()=>{
+            $('#players').toggle()
+        }) ;
+
+        $("#button").click(()=>{
+            $('#players').show()
+        }) ;
+
+
+        $('img').css({
+            width:"200px",
+            height:"200px",
+        });
+       
+        $("#virat").click(()=>{
+            $('.one').toggle().text("Virat Kohli is one of the greatest modern-day cricketers, known for his aggressive mindset, exceptional consistency, and strong leadership. A former captain of the Indian national team across formats, he has set numerous records with his prolific run-scoring and unmatched fitness levels. Kohli’s passion, discipline, and ability to perform under pressure have made him an inspiration to millions and a global icon of the game.")
+
+        })
+         $("#rohit").click(()=>{
+            $('.two').toggle().text("Rohit Sharma is one of the most elegant and destructive batsmen in modern cricket, admired for his effortless timing and calm approach. Known as the “Hitman,” he holds multiple records, including the highest individual score in ODIs and the most double centuries in the format. As a successful captain, Rohit has led India with composure and tactical intelligence, making him a pillar of Indian cricket.")
+
+        })
+         $("#sachin").click(()=>{
+            $('.three').toggle().text("Sachin Tendulkar, widely known as the “God of Cricket,” is regarded as one of the greatest batsmen in the history of the game. With a career spanning over two decades, he set unmatched records, including 100 international centuries and the most runs in international cricket. His technique, humility, and dedication inspired generations of cricketers and made him a true symbol of Indian cricket worldwide.")
+
+        })
+
+        $('#mrf').on("click",()=>{
+            alert("Virat Carrer Stats!")
+            $('.viratcarrer').toggle();
+
+        })
+         $('#ceat').on("click",()=>{
+            alert("Rohit Carrer Stats!")
+            $('.rohitcarrer').toggle();
+        })
+         $('#adidas').on("click",()=>{
+            alert("Sachin Carrer Stats!")
+            $('.sachincarrer').toggle();
+        })
+
+    
+    })
+    </script>
+    <style>
+        #players{
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 20px;
+            text-align: center;
+            background-color:  rgba(16, 75, 48, 0.75);
+        }
+        h4{
+            background-color: beige;
+            border-radius: auto;
+        }
+        p{
+            color:cornsilk;
+            padding:20px;
+        }
+        .one{
+            background-color: black;
+        }
+        .two{
+            background-color: brown;
+        }
+        .three{
+            background-color: darkblue;
+        }
+    </style>
+</head>
+<body>
+    <div>
+        <h1 >Cricketing World</h1>
+        <p id="about">Cricket is one of the most popular and widely followed sports in the world, especially in countries like India, England, Australia, and Pakistan. It is a game of skill, strategy, and teamwork, played between two teams where one side bats to score runs and the other bowls and fields to restrict them. Cricket is known for its different formats—Test matches that test patience and endurance, One Day Internationals that balance skill and speed, and T20 matches that bring fast-paced excitement.</p>
+        <button id="button">Show cricketers</button>
+        <button id="hide">Hide Cricketers</button>
+        <button id="toggle">Hide&Show Cricketers</button>
+        <div id="players">
+            <div>
+                <div id="virat"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRyToHgbacDJTameKSBDcsGhGmQYXa03GWASFVxj6-YwJLzhX4nl2h5ZDd17Ji9VcGF3KH4mjzheXQsQHURMhgc605-6pjiVdfLKBAI_3flFA&s=10">
+                <h4>Virat Kohli</h4>
+                </div>
+                <p class="one"></p>
+                <button id="mrf">Stats</button>
+                <article class="viratcarrer">
+                <h2>Virat Kohli – Career Statistics</h2>
+
+                <table>
+                    <tr>
+                        <th>Format</th>
+                        <th>Matches</th>
+                        <th>Runs</th>
+                        <th>Centuries</th>
+                        <th>Average</th>
+                    </tr>
+                    <tr>
+                        <td>Tests</td>
+                        <td>113</td>
+                        <td>8848</td>
+                        <td>29</td>
+                        <td>49.15</td>
+                    </tr>
+                    <tr>
+                        <td>ODIs</td>
+                        <td>292</td>
+                        <td>13848</td>
+                        <td>50</td>
+                        <td>58.67</td>
+                    </tr>
+                    <tr>
+                        <td>T20Is</td>
+                        <td>117</td>
+                        <td>4037</td>
+                        <td>1</td>
+                        <td>51.75</td>
+                    </tr>
+                </table>
+            </article>
+
+            </div>
+
+            <div>
+                <div id="rohit"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQMwnQlADS4nZuIXFfOyFKQ3KgspzfbhGKjlQ&s" alt="">
+                <h4>Rohit sharma</h4>
+                </div>
+                <p class="two"></p>
+                <button id="ceat">Stats</button>
+                <article class="rohitcarrer">
+                <h2>Rohit Sharma – Career Statistics</h2>
+
+                <table >
+                    <tr>
+                        <th>Format</th>
+                        <th>Matches</th>
+                        <th>Runs</th>
+                        <th>Centuries</th>
+                        <th>Average</th>
+                    </tr>
+                    <tr>
+                        <td>Tests</td>
+                        <td>56</td>
+                        <td>4300+</td>
+                        <td>12</td>
+                        <td>45+</td>
+                    </tr>
+                    <tr>
+                        <td>ODIs</td>
+                        <td>262</td>
+                        <td>10700+</td>
+                        <td>31</td>
+                        <td>49+</td>
+                    </tr>
+                    <tr>
+                        <td>T20Is</td>
+                        <td>151</td>
+                        <td>3974+</td>
+                        <td>5</td>
+                        <td>31+</td>
+                    </tr>
+                </table>
+            </article>
+
+            </div>
+
+            <div>
+                <div id="sachin"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTExjxfm3ScalOYaUxAIhMV98paEmb9JePo0A&s" alt="">
+                <h4>Sachin Tendulkar</h4>
+                </div>
+                <p class="three"></p>
+                <button id="adidas">Stats</button>
+                <article class="sachincarrer">
+                <h2>Sachin Tendulkar – Career Statistics</h2>
+
+                <table>
+                    <tr>
+                        <th>Format</th>
+                        <th>Matches</th>
+                        <th>Runs</th>
+                        <th>Centuries</th>
+                        <th>Average</th>
+                    </tr>
+                    <tr>
+                        <td>Tests</td>
+                        <td>200</td>
+                        <td>15921</td>
+                        <td>51</td>
+                        <td>53.78</td>
+                    </tr>
+                    <tr>
+                        <td>ODIs</td>
+                        <td>463</td>
+                        <td>18426</td>
+                        <td>49</td>
+                        <td>44.83</td>
+                    </tr>
+                    <tr>
+                        <td>T20Is</td>
+                        <td>1</td>
+
+            </div>
+
+        </div>
+    </div>
+</body>
+</html>
